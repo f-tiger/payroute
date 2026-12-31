@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "name": "payroute",
+  "title": "PayRoute OPC Margin Compiler",
+  "homepage": "https://payroute.agiscorecard.com/",
+  "skills": [
+    {
+      "name": "payroute",
+      "path": "skills/payroute/SKILL.md"
+    }
+  ]
+}
