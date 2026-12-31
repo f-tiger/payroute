@@ -1,0 +1,24 @@
+{
+  "name": "@f-tiger/payroute",
+  "version": "1.0.0",
+  "description": "Zero signup, zero monthly bloat. Test any domain or config live at the edge, preview Fix #1 free, and download the complete production fix pack for $9.90.",
+  "type": "module",
+  "bin": {
+    "payroute": "./bin/payroute.mjs"
+  },
+  "keywords": [
+    "payroute",
+    "mcp",
+    "agent-skill",
+    "llms-txt",
+    "ucp",
+    "cloudflare-workers",
+    "opc"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/f-tiger/payroute.git"
+  },
+  "homepage": "https://payroute.agiscorecard.com/"
+}
